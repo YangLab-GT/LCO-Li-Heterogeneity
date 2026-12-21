@@ -1,3 +1,0 @@
-# Li octahedral distortion
-
-The example selects Li site 7 in the x = 8/12 initial endpoint. Set INPUT_FILE to the structure of interest and LOCAL_SITE to its one-based migrating Li index in the full site list. Run `python csm.py`. ChemEnv resolves O:6 environments and weights valid CSM values by their environment fractions. Following Section 4.2, calculate local CSM separately for the forward and backward hops using their respective starting structures. Set HOP_SITES to all Li sites directly involved in each event. The global mean excludes those sites. Inspect site_CSM.csv, CSM_summary.txt and csm.png. Record unresolved sites and keep the same inclusion rule across configurations.
