@@ -10,12 +10,6 @@ To understand why, we combined first-principles calculations of individual Li ho
 
 *The animation illustrates the charging process schematically. Layer labels show initial compositions. Activation energies are reported with one bootstrap standard deviation (Table 1).*
 
-## Explore the simulations
-
-These templates illustrate the workflows behind Figures 1–6 and Table 1. Use the supplied structures or substitute your own. The Python scripts take user-provided calculations and trajectories as inputs.
-
-Start with [the structure registry](systems.csv), [MD settings](02_MLIP_MD/LAMMPS_Template/protocol.csv) and [the file inventory](FILES.csv). Third-party potential files, training data, PAW datasets and raw simulation outputs are excluded.
-
 ## Setup
 
 Use a Python 3.12 environment.
