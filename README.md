@@ -16,16 +16,6 @@ These templates illustrate the workflows behind Figures 1–6 and Table 1. Use t
 
 Start with [the structure registry](systems.csv), [MD settings](02_MLIP_MD/LAMMPS_Template/protocol.csv) and [the file inventory](FILES.csv). Third-party potential files, training data, PAW datasets and raw simulation outputs are excluded.
 
-| Paper | Scientific question | Starting point |
-|---|---|---|
-| §§3.1–3.2, 4.1 · Fig. 1 | How does vacancy order affect migration? | [Small cells and CI-NEB](01_DFT_CI_NEB/README.md) |
-| §4.2 · Fig. 2 | How distorted is the Li environment? | [Octahedral CSM](01_DFT_CI_NEB/CSM_Analysis/README.md) |
-| §§3.1, 3.3, 4.3 · Fig. 3 | How were composition gradients introduced? | [Large cells and dynamics](02_MLIP_MD/README.md) |
-| §4.3.1 · Fig. 4 and Table 1 | How do layers differ in diffusivity? | [Transport workflow](03_Post_Processing/README.md) |
-| §4.3.2 | How does transport vary within layers? | [Group selection](03_Post_Processing/MSD/README.md) |
-| §4.3.3 · Fig. 5 | How do oxygen planes separate? | [Spacing](03_Post_Processing/Interlayer_Spacing/README.md) |
-| §4.3.4 · Fig. 6 | How do Li displacement distributions compare with bulk? | [Displacements](03_Post_Processing/Li_Displacement/README.md) |
-
 ## Setup
 
 Use a Python 3.12 environment.
