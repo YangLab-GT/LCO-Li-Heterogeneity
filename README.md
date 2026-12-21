@@ -1,5 +1,9 @@
 # Lithium heterogeneity and migration in layered LiCoO₂
 
+![Schematic charging of LiCoO₂ particles with weak and strong interlayer Li gradients. Blue rows compare the same initial Li content in both models.](assets/li-transport.gif)
+
+**At the same initial layer composition (Li₀.₈₉), the activation energy for Li diffusion rises from 477 ± 23 meV in Neq1 to 639 ± 81 meV in Neq3.** The animation illustrates how Li depletion can vary across a particle during charging. Layer labels refer to the initial compositions. The charging rates and motion are schematic. Activation energies and their bootstrap standard deviations come from Table 1.
+
 These templates illustrate the workflows behind Figures 1–6 and Table 1. Use the supplied structures or substitute your own. The Python scripts take user-provided calculations and trajectories as inputs.
 
 Start with [the structure registry](systems.csv), [MD settings](02_MLIP_MD/LAMMPS_Template/protocol.csv) and [the file inventory](FILES.csv). Third-party potential files, training data, PAW datasets and raw simulation outputs are excluded.
