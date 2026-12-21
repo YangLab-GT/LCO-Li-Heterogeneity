@@ -1,0 +1,12 @@
+family,system,case,Li,Co,O,directory
+bulk,x0_778,x0_778,84,108,216,02_MLIP_MD/Bulk/x0_778
+bulk,x0_833,x0_833,90,108,216,02_MLIP_MD/Bulk/x0_833
+bulk,x0_889,x0_889,96,108,216,02_MLIP_MD/Bulk/x0_889
+bulk,x0_916,x0_916,99,108,216,02_MLIP_MD/Bulk/x0_916
+bulk,x0_944,x0_944,102,108,216,02_MLIP_MD/Bulk/x0_944
+interlayer,x1_x0_889_x0_778,x1_x0_889_x0_778_C3,96,108,216,02_MLIP_MD/Interlayer/x1_x0_889_x0_778_C3
+interlayer,x1_x0_916_x0_833,x1_x0_916_x0_833_C2,99,108,216,02_MLIP_MD/Interlayer/x1_x0_916_x0_833_C2
+interlayer,x1_x0_944_x0_889,x1_x0_944_x0_889_C1,102,108,216,02_MLIP_MD/Interlayer/x1_x0_944_x0_889_C1
+intralayer,x1_x0_889_x0_778,x1_x0_889_x0_778_C3,97,108,216,02_MLIP_MD/Intralayer/x1_x0_889_x0_778_C3
+intralayer,x1_x0_916_x0_833,x1_x0_916_x0_833_C2,99,108,216,02_MLIP_MD/Intralayer/x1_x0_916_x0_833_C2
+intralayer,x1_x0_944_x0_889,x1_x0_944_x0_889_C1,102,108,216,02_MLIP_MD/Intralayer/x1_x0_944_x0_889_C1
