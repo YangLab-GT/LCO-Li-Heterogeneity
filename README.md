@@ -1,5 +1,9 @@
 # Lithium heterogeneity and migration in layered LiCoO₂
 
+This repository contains structures and simulation templates for our published article in *Materials Advances*.
+
+Xinqiang Rao and Julia H. Yang, [Li migration under non-equilibrium conditions in layered LiCoO₂](https://doi.org/10.1039/D6MA01557C). DOI 10.1039/D6MA01557C.
+
 ![Schematic charging of LiCoO₂ particles with weak and strong interlayer Li gradients. Blue rows compare the same initial Li content in both models.](assets/li-transport.gif)
 
 **When fast charging leaves lithium unevenly distributed across a cathode, how does that affect the way Li ions move within a single layer?**
@@ -24,4 +28,4 @@ For individual steps, run commands from the folder containing the script. Edit p
 
 ## Attribution and scope
 
-The prototype is based on Materials Project mp-22526. The manuscript cites K. Kim et al., *Energy Storage Materials* **73** (2024), 103842 for the potential. Obtain any required access directly from the rights holders. The interface example grants no rights to third-party materials.
+The prototype is based on Materials Project mp-22526. Our article cites K. Kim et al., *Energy Storage Materials* **73** (2024), 103842 for the potential. Obtain any required access directly from the rights holders. The interface example grants no rights to third-party materials.
