@@ -14,18 +14,6 @@ To understand why, we combined first-principles calculations of individual Li ho
 
 *The animation illustrates the charging process schematically. Layer labels show initial compositions. Activation energies are reported with one bootstrap standard deviation (Table 1).*
 
-## Setup
-
-Use a Python 3.12 environment.
-
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-For individual steps, run commands from the folder containing the script. Edit parameters near the top or supply the documented arguments. Use separate working copies for different runs because analysis outputs reuse names. For large jobs, read raw files on the compute system and retain compact tables. Keep simulation outputs and private dependencies outside this directory.
-
 ## Attribution and scope
 
 The prototype is based on Materials Project mp-22526. Our article cites K. Kim et al., *Energy Storage Materials* **73** (2024), 103842 for the potential. Obtain any required access directly from the rights holders. The interface example grants no rights to third-party materials.
